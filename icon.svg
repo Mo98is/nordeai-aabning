@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="NORDÉ AI">
+<title>NORDÉ AI</title>
+<defs>
+  <radialGradient id="bg" cx="50%" cy="42%" r="70%">
+    <stop offset="0" stop-color="#2e2416"/>
+    <stop offset=".55" stop-color="#120f0b"/>
+    <stop offset="1" stop-color="#060505"/>
+  </radialGradient>
+  <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+    <stop offset="0" stop-color="#D4AF7F" stop-opacity=".45"/>
+    <stop offset="1" stop-color="#D4AF7F" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="n" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#FFF3D6"/>
+    <stop offset=".45" stop-color="#E2C08C"/>
+    <stop offset="1" stop-color="#9C7442"/>
+  </linearGradient>
+  <linearGradient id="ring" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#B8935E" stop-opacity=".45"/>
+    <stop offset=".5" stop-color="#FFF1CF"/>
+    <stop offset="1" stop-color="#B8935E" stop-opacity=".45"/>
+  </linearGradient>
+</defs>
+<rect width="512" height="512" rx="112" fill="url(#bg)"/>
+<rect x="6" y="6" width="500" height="500" rx="106" fill="none" stroke="#D4AF7F" stroke-opacity=".28" stroke-width="4"/>
+<circle cx="256" cy="256" r="190" fill="url(#glow)"/>
+<!-- kredsløbets bagside (bag N'et) -->
+<g transform="rotate(-22 256 256)">
+  <path d="M38 256A218 70 0 0 1 474 256" fill="none" stroke="#B8935E" stroke-width="10" stroke-opacity=".45" stroke-linecap="round"/>
+</g>
+<!-- brandets N -->
+<g transform="translate(32.9 30.6) scale(2.3)">
+  <path d="M40 160V40H78L128 118V46L154 36V160H116L66 82V160Z" fill="url(#n)"/>
+</g>
+<!-- kredsløbets forside (foran N'et) og en gnist -->
+<g transform="rotate(-22 256 256)">
+  <path d="M38 256A218 70 0 0 0 474 256" fill="none" stroke="#0b0907" stroke-width="24" stroke-opacity=".75" stroke-linecap="round"/>
+  <path d="M38 256A218 70 0 0 0 474 256" fill="none" stroke="url(#ring)" stroke-width="11" stroke-linecap="round"/>
+  <path d="M423 303l6 -18 6 18 18 6 -18 6 -6 18 -6 -18 -18 -6z" fill="#FFF6E0"/>
+  <circle cx="429" cy="309" r="16" fill="#FFF6E0" fill-opacity=".25"/>
+</g>
+</svg>
